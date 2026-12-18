@@ -28,6 +28,8 @@ button{font:inherit;min-height:44px;border-radius:10px;cursor:pointer;border:0}
 .bar .arr{font-size:22px;background:var(--acc);color:#fff}
 #play{background:#f4f2ee;color:#1d1b1a;font-weight:700}
 #cont[aria-pressed=false]{opacity:.55}
+.bar a.shelf{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:10px;background:#2e2a28;color:#eee;text-decoration:none;font-size:15px}
+#start a.quiet{display:inline-flex;align-items:center;color:#ccc;font-size:15px}
 #count{min-width:6em;text-align:center;font-variant-numeric:tabular-nums}
 #ttl{flex-basis:100%;text-align:center;font-size:13px;color:#aaa;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
@@ -48,6 +50,7 @@ button{font:inherit;min-height:44px;border-radius:10px;cursor:pointer;border:0}
   .bar{flex-direction:column;flex-wrap:nowrap;justify-content:center;gap:6px;padding:6px max(8px,env(safe-area-inset-right)) 6px 8px}
   .bar button{min-height:40px;padding:0 10px;font-size:14px;width:100%}
   .bar .arr{font-size:18px}
+  .bar a.shelf{min-height:40px;width:100%;font-size:14px;padding:0 10px}
   #ttl{display:none}
   #count{min-width:0;font-size:14px}
   #start .in{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto auto auto;max-width:680px;text-align:left;justify-items:start;column-gap:24px;row-gap:12px;align-items:center}
@@ -66,12 +69,14 @@ button{font:inherit;min-height:44px;border-radius:10px;cursor:pointer;border:0}
     <p>音声に合わせて、ページが自動でめくれます。</p>
     <button class="go" id="go">▶ 聞きながら読む</button>
     <button class="quiet" id="read">音声なしで読む</button>
+    <a class="quiet" href="https://yoshi0213saku-spec.github.io/komic_hondana/">‹ 本棚にもどす</a>
   </div>
 </div>
 
 <div id="stage"></div>
 <div class="bar">
   <div id="ttl">谷の道しるべ　第三話　峠の茶屋</div>
+  <a class="shelf" href="https://yoshi0213saku-spec.github.io/komic_hondana/" aria-label="本棚にもどす">‹ 本棚</a>
   <button class="arr" id="prev" aria-label="左のページへ">◀</button>
   <span id="count"></span>
   <button class="arr" id="next" aria-label="右のページへ">▶</button>
